@@ -1,0 +1,17 @@
+services:
+  backend:
+    build: .
+    container_name: fastapi-backend
+    ports:
+      - "8000:8000"
+    environment:
+      # This routes the API call out of Docker and into your Windows OS
+      - OLLAMA_HOST=http://host.docker.internal:11434
+
+  frontend:
+    build: C:/Users/DELL/ai-frontend
+    container_name: react-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend

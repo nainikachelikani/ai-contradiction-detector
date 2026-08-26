@@ -1,0 +1,15 @@
+# Python / Virtual Environment
+ai-env/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node / React
+ai-frontend/node_modules/
+ai-frontend/dist/
+ai-frontend/.env.local
+
+# Docker & OS
+.DS_Store
+Thumbs.db
